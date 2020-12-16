@@ -12,7 +12,7 @@ Insert
     ENV http_proxy http://your-proxy.com:8080
     ENV https_proxy http://your-proxy.com:8080
 
-into the Dockerfiles located under [docker](/docker) and into the [.env file](/.env) (without the ENV part and an `=` sign in between).
+into the Dockerfiles located under [docker](https://github.com/tfreundo/airflow-dev-env/tree/main/docker) and into the [.env file](https://github.com/tfreundo/airflow-dev-env/blob/main/.env) (without the ENV part and an `=` sign in between).
 
 ## Docker Compose failed to build - Filesharing has been cancelled
 **Problem:**
