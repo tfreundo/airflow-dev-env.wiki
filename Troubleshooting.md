@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Behind a (corporate) proxy
 In general it should be enough to configure your proxy via environment variables resp. the Docker proxy settings.
 Alternatively, you can add the proxy settings explicitly:
