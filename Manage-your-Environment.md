@@ -1,3 +1,5 @@
+This page holds information how to manage and customize your environment and therefore get the most out of it.
+
 ## Manage your airflow-dev-env
 ![managepy.png](https://raw.githubusercontent.com/tfreundo/airflow-dev-env/main/images/managepy.png)
 
