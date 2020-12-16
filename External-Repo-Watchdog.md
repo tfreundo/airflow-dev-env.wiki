@@ -7,7 +7,7 @@ It will:
 * Sync your DAGs and Plugins continuously when just running `python airflow_watchdog.py`. Using this you can develop on your external repo (cloned on your local machine) and on every save there, it will be synced to this repository and will directly be available in your Airflow running in the `airflow-dev-env`. If that's not convenient ... ;)
 
 ## How to configure it
-Simply open the [watchdog_config.json](scripts/airflow_watchdog/watchdog_config.json) and enter the **paths to your DAGs and Plugins** of your external repo (cloned on your local machine) or **leave it as an empty string if you don't want to sync**.
+Simply open the [watchdog_config.json](https://github.com/tfreundo/airflow-dev-env/blob/main/scripts/airflow_watchdog/watchdog_config.json) and enter the **paths to your DAGs and Plugins** of your external repo (cloned on your local machine) or **leave it as an empty string if you don't want to sync**.
 
 ## First run
 If it's you're first run, it makes sense to run `python airflow_watchdog.py --sync` once. This makes sure, that the `airflow-dev-env/airflow` folder is already in sync with your external repository.
@@ -47,9 +47,9 @@ If I for example just want to sync my DAGs, it would look like this:
 ### Trigger a sync once
 Execute `python airflow_watchdog.py --sync`
 
-![managepy_watchdog_triggersynconce.png](../../images/managepy_watchdog_triggersynconce.png)
+![managepy_watchdog_triggersynconce.png](https://github.com/tfreundo/airflow-dev-env/tree/main/images/managepy_watchdog_triggersynconce.png)
 
 ### Start Watchdog (continuous sync)
 Execute `python airflow_watchdog.py` and continuously sync your configured folders.
 
-![managepy_watchdog_triggersynconce.png](../../images/managepy_watchdog_continuoussync.png)
+![managepy_watchdog_triggersynconce.png](https://github.com/tfreundo/airflow-dev-env/tree/main/images/managepy_watchdog_continuoussync.png)
