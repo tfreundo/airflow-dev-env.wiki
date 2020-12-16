@@ -1,3 +1,6 @@
+On this page you will find general stumble stones and how to solve them.
+If you have an issue, that is not listed here, feel free to [open an Issue](https://github.com/tfreundo/airflow-dev-env/issues/new)
+
 ## Behind a (corporate) proxy
 In general it should be enough to configure your proxy via environment variables resp. the Docker proxy settings.
 Alternatively, you can add the proxy settings explicitly:
