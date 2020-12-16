@@ -47,9 +47,9 @@ If I for example just want to sync my DAGs, it would look like this:
 ### Trigger a sync once
 Execute `python airflow_watchdog.py --sync`
 
-![managepy_watchdog_triggersynconce.png](https://github.com/tfreundo/airflow-dev-env/tree/main/images/managepy_watchdog_triggersynconce.png)
+![managepy_watchdog_triggersynconce.png](https://raw.githubusercontent.com/tfreundo/airflow-dev-env/main/images/managepy_watchdog_triggersynconce.png)
 
 ### Start Watchdog (continuous sync)
 Execute `python airflow_watchdog.py` and continuously sync your configured folders.
 
-![managepy_watchdog_triggersynconce.png](https://github.com/tfreundo/airflow-dev-env/tree/main/images/managepy_watchdog_continuoussync.png)
+![managepy_watchdog_triggersynconce.png](https://raw.githubusercontent.com/tfreundo/airflow-dev-env/main/images/managepy_watchdog_continuoussync.png)
