@@ -1,4 +1,4 @@
-On this page you will find general stumble stones and how to solve them.
+This page describes general stumble stones and how to solve them.
 
 If you have an issue, that is not listed here, feel free to [open an Issue](https://github.com/tfreundo/airflow-dev-env/issues/new).
 
